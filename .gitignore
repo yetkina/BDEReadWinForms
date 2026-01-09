@@ -1,0 +1,39 @@
+# Visual Studio ve ilgili dosyalar
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build sonuçlarý
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Geçici dosyalar
+*.tmp
+*.temp
+*.log
+
+# IDE dosyalarý
+.idea/
+*.swp
+*.swo
+*~
+
+# OS dosyalarý
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Dosya sistemi
+.DS_Store

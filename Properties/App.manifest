@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <assemblyIdentity version="1.0.0.0" processorArchitecture="*" name="BDEReadWinForms" type="win32" />
+  <description>BDE Log Okuyucu - Excel Dönüþtürücü</description>
+  
+  <!-- UAC Ýlkesi: Ýzin Düzeyleri -->
+  <!-- asInvoker: Uygulamayý açan kullanýcýyla ayný izinlerle çalýþ -->
+  <!-- highestAvailable: Mevcut en yüksek izin düzeyiyle çalýþ (Admin ise Admin olarak) -->
+  <!-- requireAdministrator: Uygulamayý çalýþtýrmak için Admin haklarý zorunlu kýl -->
+  <asmv2:trustInfo xmlns:asmv2="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges>
+        <!-- asInvoker: Normal kullanýcý izinleriyle çalýþ (önerilen) -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </asmv2:trustInfo>
+
+  <!-- DPI Uyumluluðu Ayarlarý -->
+  <!-- Yüksek DPI ekranlarda (4K, 2K gibi) uygulamanýn düzgün görüntülenmesini saðlar -->
+  <asmv2:compatibility xmlns:asmv2="urn:schemas-microsoft-com:asm.v2">
+    <compatibleFrameworks>
+      <framework assemblyVersion="4.0.30319" name=".NETFramework" publicKeyToken="b77a5c561934e089" version="v4.0" />
+    </compatibleFrameworks>
+  </asmv2:compatibility>
+
+  <!-- Windows Tema Desteði -->
+  <!-- Uygulamanýn Windows XP ve sonrasý görsel stillerini doðru þekilde göstermesini saðlar -->
+  <asmv3:application xmlns:asmv3="urn:schemas-microsoft-com:asm.v3">
+    <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">
+      <dpiAware>true</dpiAware>
+    </asmv3:windowsSettings>
+  </asmv3:application>
+
+</asmv1:assembly>
